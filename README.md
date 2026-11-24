@@ -29,4 +29,4 @@
 
 ## 教材公開
 
-レポートPDF等の公開形式を勝手に別媒体へ変換しない。原本、既存の同種資料の掲載方式、サイト内の命名・リンク規則、公開後の検証手順については、授業固有 governance と [授業教材のホームページ公開の共通手順](https://github.com/kobayashi-mitsuki/teaching-governance/blob/main/workflows/material-publication.md) を参照する。
+レポートPDF等の公開形式を勝手に別媒体へ変換しない。原本、既存の同種資料の掲載方式、サイト内の命名・リンク規則、公開後の検証手順については、授業固有 governance と [授業教材のホームページ公開の共通手順](https://github.com/kobayashi-mitsuki/work-platform-kb/blob/main/03-knowledge/guides/teaching-operations.md#教材のホームページ掲載) を参照する。
