@@ -22,6 +22,7 @@ title: "フーリエ解析"
 - [第5回 項別微分・項別積分](fourier-analysis/reports/r8-fourier-analysis-report-05.pdf)
 - [第6回 滑らかさとフーリエ係数の減衰・平行移動・Gibbs現象](fourier-analysis/reports/r8-fourier-analysis-report-06.pdf)
 - [第7回 内積空間と正規直交系](fourier-analysis/reports/r8-fourier-analysis-report-07.pdf)
+- [第8回 ノルム収束・ベッセルの不等式・ヒルベルト空間の級数](fourier-analysis/reports/r8-fourier-analysis-report-08.pdf)
 
 </details>
 
