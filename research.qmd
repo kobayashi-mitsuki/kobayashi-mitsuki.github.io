@@ -4,14 +4,14 @@ title: "研究活動"
 
 ## 研究概要
 
-主たる研究分野として、確率過程の統計的推測の研究を行っている。\
-確率微分方程式、ガウス過程および連続測定下の開放量子系を対象に、観測データから未知パラメータや関数を推定する方法を構成し、推定量の一致性、漸近分布および漸近有効性を解析している。
+主に、確率過程の統計的推測の研究を行っています。\
+確率微分方程式、ガウス過程および連続測定下の開放量子系を対象に、観測データから未知パラメータや関数を推定する方法を構成し、推定量の一致性、漸近分布および漸近有効性を解析しています。
 
-確率微分方程式の離散観測に関しては、小分散漸近のもとで、アダムス法に基づく最小二乗推定法と、ジャンプ拡散過程に対する閾値型擬似尤度推定法を研究してきた。\
-ガウス過程については、時間依存の平均関数を対象に、最尤推定法と推定量の漸近特性を研究している。
+確率微分方程式の離散観測に関しては、小分散漸近のもとで、アダムス法に基づく最小二乗推定法と、ジャンプ拡散過程に対する閾値型擬似尤度推定法を研究してきました。\
+ガウス過程については、時間依存の平均関数を対象に、最尤推定法と推定量の漸近特性を研究しています。
 
-近年は、連続量子測定で得られる複数の観測記録から、拡散型確率マスター方程式の未知パラメータを推定し、その精度を評価するための統計理論に取り組んでいる。\
-また、偏微分方程式の研究では、非線形退化拡散を伴う森林モデルに対し、弱解の時間大域的な存在を示した。
+近年は、連続量子測定で得られる複数の観測記録から、拡散型確率マスター方程式の未知パラメータを推定し、その精度を評価するための統計理論に取り組んでいます。\
+また、偏微分方程式の研究では、非線形退化拡散を伴う森林モデルに対し、弱解の時間大域的な存在を示しました。
 
 ### 研究分野
 
@@ -21,75 +21,52 @@ title: "研究活動"
 
 統計的推測、統計的漸近理論、確率過程、確率微分方程式、確率マスター方程式、開放量子系、連続量子測定、ガウス過程、レヴィ過程、偏微分方程式
 
-## 論文・プレプリントと関連発表
+## プレプリント（arXiv）
 
-### 連続量子測定におけるパラメータ推定
+- Mitsuki Kobayashi and Shohei Nakajima (2026). [Parameter Estimation for Diffusive Stochastic Master Equations in Continuously Observed Quantum Systems](https://arxiv.org/abs/2609.10291). arXiv:2609.10291.
+- Mitsuki Kobayashi, Yuto Nishiwaki, Yasutaka Shimizu, and Nobutoki Takaoka (2025). [Maximum likelihood estimation of mean functions for Gaussian processes under small noise asymptotics](https://arxiv.org/abs/2507.05628). arXiv:2507.05628.
 
-**プレプリント**  
-Mitsuki Kobayashi and Shohei Nakajima (2026). [Parameter Estimation for Diffusive Stochastic Master Equations in Continuously Observed Quantum Systems](https://arxiv.org/abs/2609.10291). arXiv:2609.10291.
+## 査読付き論文
 
-**関連発表**
+- Mitsuki Kobayashi and Yasutaka Shimizu (2023). [Threshold estimation for jump-diffusions under small noise asymptotics](https://doi.org/10.1007/s11203-023-09286-y). *Statistical Inference for Stochastic Processes*, **26**(2), 361–411.
+- Mitsuki Kobayashi and Yasutaka Shimizu (2022). [Least-squares estimators based on the Adams method for stochastic differential equations with small Lévy noise](https://doi.org/10.1007/s42081-022-00155-1). *Japanese Journal of Statistics and Data Science*, **5**(1), 217–240.
+- Mitsuki Kobayashi and Yoshio Yamada (2020). [Global existence of weak solutions to forest kinematic model with nonlinear degenerate diffusion](https://gakuto.co.jp/docs/download/pdf/amsa_vol29_187-209.pdf). *Advances in Mathematical Sciences and Applications*, **29**(1), 187–209.
 
-- 「連続観測量子系における拡散型確率マスター方程式のパラメータ推定」
-  - [2026年度統計関連学会連合大会](https://pub.confit.atlas.jp/ja/event/jfssa2026/presentation/4HAM-03)（2026年9月）
-  - [量子基礎・量子情報の新展開](https://indico.yukawa.kyoto-u.ac.jp/event/88/contributions/2104/)（2026年8月）
-  - 早稲田統計科学セミナー（2026年7月）
-- 「複数の量子軌道に基づく開放量子系のパラメータ推定」 [日本数学会2026年度秋季総合分科会](https://math.or.jp/assets/file/activity/meeting/kobe26sept/talklist/talklist26sept_ja_20260714.pdf#page=42)（2026年9月、共同発表）
+## 主な講演・発表
 
-### ガウス過程の平均関数の推定
+- **連続量子測定におけるパラメータ推定**
+    - 「連続観測量子系における拡散型確率マスター方程式のパラメータ推定」
+        - [2026年度統計関連学会連合大会](https://pub.confit.atlas.jp/ja/event/jfssa2026/presentation/4HAM-03)（2026年9月）
+        - [量子基礎・量子情報の新展開](https://indico.yukawa.kyoto-u.ac.jp/event/88/contributions/2104/)（2026年8月）
+        - 早稲田統計科学セミナー（2026年7月）
+    - 「複数の量子軌道に基づく開放量子系のパラメータ推定」 [日本数学会2026年度秋季総合分科会](https://math.or.jp/assets/file/activity/meeting/kobe26sept/talklist/talklist26sept_ja_20260714.pdf#page=42)（2026年9月、共同発表）
 
-**プレプリント**  
-Mitsuki Kobayashi, Yuto Nishiwaki, Yasutaka Shimizu, and Nobutoki Takaoka (2025). [Maximum likelihood estimation of mean functions for Gaussian processes under small noise asymptotics](https://arxiv.org/abs/2507.05628). arXiv:2507.05628.
+- **ガウス過程の平均関数の推定**
+    - 「MLE-type estimation of mean functions for Gaussian processes under small noise asymptotics」 2024年度統計関連学会連合大会（2024年9月）
+    - 「Functional Estimation via Exact Likelihood Form for Continuously Observed Gaussian Process」（高岡伸旬が発表）、「Parametric Estimation via Exact Likelihood Form for Continuously Observed Gaussian Process」（西脇優斗が発表）。いずれも統計サマーセミナー（2023年8月）と統計関連学会連合大会（2023年9月）での共同研究の発表。[発表記録](https://www.shimizu.sci.waseda.ac.jp/smzlab/research/presentations/)
 
-**関連発表**
+- **ジャンプ拡散過程の閾値推定**
+    - 「Threshold estimation for stochastic differential equations with small Lévy noise」
+        - [MATRIX program “Mathematics of Risk – 2022”](https://www.matrix-inst.org.au/events/mathematics-of-risk-2022/)（2022年11月）
+        - [2022年度統計関連学会連合大会](https://www.shimizu.sci.waseda.ac.jp/smzlab/research/presentations/)（2022年9月）
 
-- 「MLE-type estimation of mean functions for Gaussian processes under small noise asymptotics」 2024年度統計関連学会連合大会（2024年9月）
-- 「Functional Estimation via Exact Likelihood Form for Continuously Observed Gaussian Process」（高岡伸旬が発表）、「Parametric Estimation via Exact Likelihood Form for Continuously Observed Gaussian Process」（西脇優斗が発表）。いずれも統計サマーセミナー（2023年8月）と統計関連学会連合大会（2023年9月）での共同研究の発表。[発表記録](https://www.shimizu.sci.waseda.ac.jp/smzlab/research/presentations/)
+- **アダムス法による確率微分方程式の推定**
+    - 「Least squares estimators based on the Adams method for discretely sampled SDEs with small Lévy noise」
+        - 数学・数理科学専攻若手研究者のための異分野・異業種研究交流会2021（2021年11月、[発表ポスター](https://www.ms.u-tokyo.ac.jp/icms/poster2021/p30.pdf)）
+        - 確率過程の統計推測の最近の展開2021（2021年3月）
 
-### ジャンプ拡散過程の閾値推定
+- **非線形退化型拡散を伴う森林モデル**
+    - 「非線形退化型拡散を伴う森林モデルにおける一様有界性」 第12回非線形偏微分方程式と変分問題（2018年2月）
+    - 「非線形退化型拡散を伴う森林モデルにおける大域解の存在」
+        - 第11回非線形偏微分方程式と変分問題（2017年2月）
+        - 第42回発展方程式研究会（2016年12月）
 
-**査読付き論文**  
-Mitsuki Kobayashi and Yasutaka Shimizu (2023). [Threshold estimation for jump-diffusions under small noise asymptotics](https://doi.org/10.1007/s11203-023-09286-y). *Statistical Inference for Stochastic Processes*, **26**(2), 361–411.
+- **常微分方程式の統計的推測**
+    - [「アダムス法を用いた常微分方程式の統計的推測」](https://www.jfssa.jp/taikai/2019/table/program_detail/pdf/1/101-200/10122.pdf) 2019年度統計関連学会連合大会（2019年9月）
+    - 「データを活用した常微分方程式における係数の最適化」 数学・数理科学専攻若手研究者のための異分野・異業種研究交流会2018（2018年11月）
 
-**関連発表**
-
-- 「Threshold estimation for stochastic differential equations with small Lévy noise」
-  - [MATRIX program “Mathematics of Risk – 2022”](https://www.matrix-inst.org.au/events/mathematics-of-risk-2022/)（2022年11月）
-  - [2022年度統計関連学会連合大会](https://www.shimizu.sci.waseda.ac.jp/smzlab/research/presentations/)（2022年9月）
-
-### アダムス法による確率微分方程式の推定
-
-**査読付き論文**  
-Mitsuki Kobayashi and Yasutaka Shimizu (2022). [Least-squares estimators based on the Adams method for stochastic differential equations with small Lévy noise](https://doi.org/10.1007/s42081-022-00155-1). *Japanese Journal of Statistics and Data Science*, **5**(1), 217–240.
-
-**関連発表**
-
-- 「Least squares estimators based on the Adams method for discretely sampled SDEs with small Lévy noise」
-  - 数学・数理科学専攻若手研究者のための異分野・異業種研究交流会2021（2021年11月、[発表ポスター](https://www.ms.u-tokyo.ac.jp/icms/poster2021/p30.pdf)）
-  - 確率過程の統計推測の最近の展開2021（2021年3月）
-
-### 非線形退化型拡散を伴う森林モデル
-
-**査読付き論文**  
-Mitsuki Kobayashi and Yoshio Yamada (2020). [Global existence of weak solutions to forest kinematic model with nonlinear degenerate diffusion](https://gakuto.co.jp/docs/download/pdf/amsa_vol29_187-209.pdf). *Advances in Mathematical Sciences and Applications*, **29**(1), 187–209.
-
-**関連発表**
-
-- 「非線形退化型拡散を伴う森林モデルにおける一様有界性」 第12回非線形偏微分方程式と変分問題（2018年2月）
-- 「非線形退化型拡散を伴う森林モデルにおける大域解の存在」
-  - 第11回非線形偏微分方程式と変分問題（2017年2月）
-  - 第42回発展方程式研究会（2016年12月）
-
-## その他の研究発表
-
-### 常微分方程式の統計的推測
-
-- [「アダムス法を用いた常微分方程式の統計的推測」](https://www.jfssa.jp/taikai/2019/table/program_detail/pdf/1/101-200/10122.pdf) 2019年度統計関連学会連合大会（2019年9月）
-- 「データを活用した常微分方程式における係数の最適化」 数学・数理科学専攻若手研究者のための異分野・異業種研究交流会2018（2018年11月）
-
-### 強い吸収を伴う反応拡散方程式
-
-- 「A large-time behavior of one dimensional dead core for a reaction-diffusion equation with strong absorption」 第37回発展方程式若手セミナー（2015年8月）
+- **強い吸収を伴う反応拡散方程式**
+    - 「A large-time behavior of one dimensional dead core for a reaction-diffusion equation with strong absorption」 第37回発展方程式若手セミナー（2015年8月）
 
 ## 所属学会
 
