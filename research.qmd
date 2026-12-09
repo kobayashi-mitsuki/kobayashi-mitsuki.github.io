@@ -39,10 +39,11 @@ title: "研究活動"
         - [2026年度統計関連学会連合大会](https://pub.confit.atlas.jp/ja/event/jfssa2026/presentation/4HAM-03)（2026年9月）
         - [量子基礎・量子情報の新展開](https://indico.yukawa.kyoto-u.ac.jp/event/88/contributions/2104/)（2026年8月）
         - 早稲田統計科学セミナー（2026年7月）
-    - 「複数の量子軌道に基づく開放量子系のパラメータ推定」 [日本数学会2026年度秋季総合分科会](https://math.or.jp/assets/file/activity/meeting/kobe26sept/talklist/talklist26sept_ja_20260714.pdf#page=42)（2026年9月、共同発表）
+    - 「複数の量子軌道に基づく開放量子系のパラメータ推定」 [日本数学会2026年度秋季総合分科会](https://www.mathsoc.jp/assets/file/activity/meeting/kobe26sept/prog26sept_ja_20260731.pdf#page=31)（2026年9月3日、中島翔平が発表）
 
 - **ガウス過程の平均関数の推定**
     - 「MLE-type estimation of mean functions for Gaussian processes under small noise asymptotics」 2024年度統計関連学会連合大会（2024年9月）
+    - 「Statistical inference for Gaussian processes with small noise asymptotics」 [CMStatistics 2023](https://iris.unito.it/retrieve/072cc1f3-6669-4d78-a037-35c5bd1ceb2d/BoA.pdf#page=206)（2023年12月18日、ベルリン、清水泰隆が発表）
     - 「Functional Estimation via Exact Likelihood Form for Continuously Observed Gaussian Process」（高岡伸旬が発表）、「Parametric Estimation via Exact Likelihood Form for Continuously Observed Gaussian Process」（西脇優斗が発表）。いずれも統計サマーセミナー（2023年8月）と統計関連学会連合大会（2023年9月）での共同研究の発表。[発表記録](https://www.shimizu.sci.waseda.ac.jp/smzlab/research/presentations/)
 
 - **ジャンプ拡散過程の閾値推定**
