@@ -24,6 +24,8 @@ title: "フーリエ解析"
 - [第7回 内積空間と正規直交系](fourier-analysis/reports/r8-fourier-analysis-report-07.pdf)
 - [第8回 ノルム収束・ベッセルの不等式・ヒルベルト空間における級数](fourier-analysis/reports/r8-fourier-analysis-report-08.pdf)
 - [第9回 多項式の直交化・直交多項式系の完全性](fourier-analysis/reports/r8-fourier-analysis-report-09.pdf)
+- [第10回 Legendre多項式の係数・フーリエ変換](fourier-analysis/reports/r8-fourier-analysis-report-10.pdf)
+- [第11回 区間平均・畳み込みの微分と関数の近似](fourier-analysis/reports/r8-fourier-analysis-report-11.pdf)
 
 </details>
 
